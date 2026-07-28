@@ -1,13 +1,7 @@
-import os
-
 import discord
 from discord.ext import commands
 
-TOKEN = os.environ.get("DISCORD_TOKEN")
-PREFIX = "!"
-
-if not TOKEN:
-    raise RuntimeError("Set the DISCORD_TOKEN environment variable before starting the bot.")
+from config import PREFIX, TOKEN
 
 intents = discord.Intents.default()
 intents.message_content = True
