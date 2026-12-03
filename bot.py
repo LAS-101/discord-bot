@@ -319,12 +319,6 @@ async def on_ready():
     print("Bot is ready!")
 
 
-@bot.command(name="who")
-async def who(ctx):
-    """Responds with a fixed message when someone types !miboun."""
-    await ctx.send("mahdy howa il mibouuuuuuun congrats u deserve it @MHDYISDEAD ")
-
-
 @bot.command(name="randomshot")
 @commands.guild_only()
 async def randomshot(ctx):
